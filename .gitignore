@@ -1,0 +1,8 @@
+.workbuddy/
+.workbuddy-ai/
+publish-preview/
+.wbapp_*.genie
+.shots/
+.live-check.png
+.DS_Store
+Thumbs.db
