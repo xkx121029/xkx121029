@@ -13,7 +13,7 @@ window.HAPPY_DATA = {
     "stars": 81,
     "forks": 0,
     "followers": 0,
-    "asOf": "2027.01.01"
+    "asOf": "2027.01.02"
   },
   "categories": [
     {
@@ -76,7 +76,7 @@ window.HAPPY_DATA = {
       "language": "Kotlin",
       "langColor": "#A97BFF",
       "stars": 70,
-      "pushed": "2026-12-31",
+      "pushed": "2027-01-02",
       "created": "2026-08-13",
       "url": "https://github.com/xkx121029/Phtomt",
       "homepage": "https://xkx121029.github.io/Phtomt/",
